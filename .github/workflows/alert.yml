@@ -14,5 +14,5 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python alert.py
         env:
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+                    NTFY_TOPIC: mystocks-8f3k2x
           WATCHLIST: SPY,QQQ,AAPL
