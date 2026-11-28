@@ -1,4 +1,4 @@
- name: Stock alert
+name: Stock alert
 on:
   schedule:
     - cron: "30 21 * * 1-5"
@@ -14,5 +14,5 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python alert.py
         env:
-                    NTFY_TOPIC: mystocks-8f3k2x
+          NTFY_TOPIC: mystocks-8f3k2x
           WATCHLIST: SPY,QQQ,AAPL
